@@ -7,7 +7,7 @@ Couvre Grande Plage, Casino Barrière, Hôtel du Palais, Rocher de la Vierge, Po
 - Deux sources interchangeables dans la même visionneuse (`web/`, three.js + Vite) :
   - **IGN, sans clé, gratuit** : MNT RGE ALTI 2 m drapé de la BD ORTHO 50 cm ; 1 959 bâtiments BD TOPO
     extrudés à leur vraie hauteur, toits à 4 pans quand la BD TOPO indique une pente, toits texturés par l'ortho.
-  - **Google Photorealistic 3D Tiles** (clé requise, voir `GOOGLE-3D-TILES.md`) : même caméra, même repère.
+  - **Google Photorealistic 3D Tiles** (clé requise, voir `web/.env.local.example`) : même caméra, même repère.
 - Caméra orthographique, azimut par pas de 90°, élévation 26,57° (ratio 2:1 pixel-art) ou 30°/35,26°.
 - Aperçu pixel, grille de tuiles (512 px à 0,25 m/px), export PNG.
 

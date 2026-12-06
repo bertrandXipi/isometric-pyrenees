@@ -142,7 +142,7 @@ const CLE = import.meta.env.VITE_GOOGLE_MAPS_KEY;
 let tuilesGoogle = null;
 async function chargerGoogle() {
   if (!CLE) {
-    etat('<b>Google 3D Tiles</b> : pas de clé. Mettre <b>VITE_GOOGLE_MAPS_KEY</b> dans <b>web/.env.local</b> puis relancer <b>npm run dev</b>. Voir GOOGLE-3D-TILES.md.');
+    etat('<b>Google 3D Tiles</b> : pas de clé. Mettre <b>VITE_GOOGLE_MAPS_KEY</b> dans <b>web/.env.local</b> puis relancer <b>npm run dev</b>. Voir web/.env.local.example.');
     return false;
   }
   if (!tuilesGoogle) {
