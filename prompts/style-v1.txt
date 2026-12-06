@@ -1,0 +1,9 @@
+Transforme cette image en pixel art isométrique dans le style de SimCity 2000 / RollerCoaster Tycoon (années 90).
+Règles strictes :
+- Garde EXACTEMENT le même cadrage, la même géométrie, la position de chaque bâtiment, rue, rocher et du trait de côte. Ne rien ajouter, ne rien retirer, ne pas recadrer.
+- Image carrée, même angle de vue isométrique.
+- Pixel art net : gros pixels visibles, contours nets, pas de flou, pas de dégradés photo, palette limitée (~32 couleurs).
+- Toits en tuiles rouge-orangé, façades blanches/crème à fenêtres en motifs répétés, arbres en boules de pixels verts, sable doré.
+- Océan : turquoise en aplats avec écume blanche stylisée en motifs de pixels (pas de texture photo).
+- Lumière venant de la gauche, ombres franches.
+Réponds uniquement avec l'image.

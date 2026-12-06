@@ -1,0 +1,3 @@
+Image 1 = la référence de style (déjà validée). Image 2 = une vue où certaines bordures sont DÉJÀ illustrées dans ce style et le reste est encore photographique.
+Transforme toute la partie photographique dans EXACTEMENT le même style que la référence (même palette, même trait, même rendu de la mer, des toits et des arbres), en prolongeant sans couture les parties déjà illustrées : les bâtiments, rues, rochers et le trait de côte doivent se raccorder parfaitement aux bordures.
+Ne modifie pas les parties déjà illustrées. Garde exactement le même cadrage et la même géométrie, ne rien ajouter ni retirer. Image carrée. Réponds uniquement avec l'image.

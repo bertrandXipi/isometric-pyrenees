@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Isometric Biarritz — prototype</title>
+  <style>:root{--fond:#0f1b22;--panneau:#0f1b22db;--texte:#e8efe9;--discret:#8fa3a6;--trait:#e8efe924;--accent:#f2b33d}*{box-sizing:border-box}html,body{background:var(--fond);height:100%;color:var(--texte);margin:0;font:13px/1.4 ui-monospace,SF Mono,Menlo,monospace;overflow:hidden}canvas{display:block}canvas.pixel{image-rendering:pixelated}#ui{background:var(--panneau);border:1px solid var(--trait);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:8px;width:290px;padding:12px 14px;position:fixed;top:12px;left:12px}#ui h1{letter-spacing:.04em;margin:0 0 2px;font-size:13px}#ui .sous{color:var(--discret);margin-bottom:10px}#ui .ligne{flex-wrap:wrap;gap:6px;margin:6px 0;display:flex}#ui button,#ui select{color:var(--texte);border:1px solid var(--trait);font:inherit;cursor:pointer;background:0 0;border-radius:5px;padding:4px 8px}#ui button:hover{border-color:var(--accent)}#ui button.on{background:var(--accent);color:#1a1408;border-color:var(--accent)}#ui label{color:var(--discret);align-items:center;gap:6px;display:flex}#ui .etat{color:var(--discret);margin-top:8px;font-size:12px}#ui .etat b{color:var(--texte);font-weight:600}#aide{color:var(--discret);font-size:11px;position:fixed;bottom:10px;left:12px}#credit{color:var(--discret);font-size:11px;position:fixed;bottom:10px;right:12px}@media (width<=600px){#ui{width:auto;left:16px;right:16px}#aide{display:none}}</style>
+  <script type="module" crossorigin src="./assets/index-csjDevWM.js"></script>
+</head>
+<body>
+  <div id="ui">
+    <h1>ISOMETRIC BIARRITZ · zone test</h1>
+    <div class="sous">Rendu orthographique isométrique (proto étape 1)</div>
+    <div class="ligne">
+      <button data-src="ign" class="on">Source IGN</button>
+      <button data-src="google" id="btn-google">Google 3D Tiles</button>
+    </div>
+    <div class="ligne" id="reperes"></div>
+    <div class="ligne">
+      <button id="rot-g">⟲ 90°</button><button id="rot-d">⟳ 90°</button>
+      <select id="angle">
+        <option value="26.565">2:1 pixel-art (26,6°)</option>
+        <option value="30">30° iso « vrai »</option>
+        <option value="35.264">35,3° iso math.</option>
+      </select>
+    </div>
+    <div class="ligne">
+      <label><input type="checkbox" id="pix" /> aperçu pixel</label>
+      <select id="pixsize"><option>2</option><option selected>3</option><option>4</option><option>6</option></select>
+      <label><input type="checkbox" id="grille" /> grille tuiles</label>
+    </div>
+    <div class="ligne"><button id="png">Exporter PNG de la vue</button></div>
+    <div class="etat" id="etat">Chargement…</div>
+  </div>
+  <div id="aide">glisser : déplacer · molette : zoom · Q/E : pivoter · clic droit : rien (vue figée isométrique)</div>
+  <div id="credit">Données © IGN (BD TOPO, RGE ALTI, BD ORTHO) — Etalab 2.0</div>
+</body>
+</html>

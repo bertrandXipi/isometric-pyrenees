@@ -1,0 +1,44 @@
+{
+  "nom": "Zone test : Grande Plage, Casino, Hôtel du Palais, Rocher de la Vierge, Port des Pêcheurs",
+  "crs": "EPSG:2154",
+  "bbox_l93": [
+    330350,
+    6275150,
+    331850,
+    6276150
+  ],
+  "dem_res_m": 2,
+  "ortho_res_m": 0.5,
+  "reperes_l93": {
+    "Grande Plage": [
+      331250,
+      6275725
+    ],
+    "Casino Barrière": [
+      331187,
+      6275612
+    ],
+    "Hôtel du Palais": [
+      331462,
+      6275937
+    ],
+    "Rocher de la Vierge": [
+      330606,
+      6275756
+    ],
+    "Port des Pêcheurs": [
+      330750,
+      6275625
+    ]
+  },
+  "note_reperes": "Repérés à l'œil sur l'orthophoto IGN, précision ~10 m",
+  "centre_l93": [
+    331100,
+    6275650
+  ],
+  "centre_wgs84": [
+    43.484033,
+    -1.560663
+  ],
+  "geoide_m": 51
+}

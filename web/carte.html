@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Biarritz carte zoomable</title>
+  <style>
+    :root { --fond: #0f1b22; --panneau: rgba(15, 27, 34, .88); --texte: #e8efe9; --discret: #8fa3a6; --trait: rgba(232, 239, 233, .14); --accent: #f2b33d; --ok: #5fc97a; --rejet: #e5534b; --regen: #f2b33d; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--fond); color: var(--texte); font: 13px/1.4 ui-monospace, "SF Mono", Menlo, monospace; }
+    #carte { position: fixed; inset: 0; background: #1d4d5c; }
+    #carte.pixel img.leaflet-tile { image-rendering: pixelated; }
+    #ui { position: fixed; z-index: 1000; top: 12px; left: 12px; width: 300px; background: var(--panneau); border: 1px solid var(--trait); border-radius: 8px; padding: 12px 14px; backdrop-filter: blur(6px); }
+    #ui h1 { font-size: 13px; margin: 0 0 8px; letter-spacing: .04em; }
+    .ligne { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; align-items: center; }
+    button { background: transparent; color: var(--texte); border: 1px solid var(--trait); border-radius: 5px; padding: 4px 8px; font: inherit; cursor: pointer; }
+    button:hover { border-color: var(--accent); }
+    button.on { background: var(--accent); color: #1a1408; border-color: var(--accent); }
+    label { color: var(--discret); display: flex; gap: 6px; align-items: center; }
+    .etat { color: var(--discret); font-size: 12px; margin-top: 8px; }
+    .pastille { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+    .leaflet-container { font: inherit; }
+    .case-revue { border: 1.5px solid; border-radius: 0; }
+    a { color: var(--accent); }
+    @media (max-width: 600px) { #ui { left: 16px; right: 16px; width: auto; } }
+  </style>
+</head>
+<body>
+  <div id="carte"></div>
+  <div id="ui">
+    <h1>BIARRITZ · carte zoomable</h1>
+    <div class="ligne" id="sources"></div>
+    <div class="ligne"><label>calque masque <input type="range" id="opmasque" min="0" max="1" step="0.05" value="0" /></label></div>
+    <div class="ligne"><label><input type="checkbox" id="revue" /> mode revue</label></div>
+    <div class="etat" id="aide-revue" hidden>
+      Clic sur une tuile : <span class="pastille" style="background:var(--ok)"></span>ok →
+      <span class="pastille" style="background:var(--rejet)"></span>rejet →
+      <span class="pastille" style="background:var(--regen)"></span>à regénérer → vide.
+      Enregistré dans <b>tiles/revue.json</b>.
+    </div>
+    <div class="etat" id="etat"></div>
+    <div class="etat"><a href="/">← prototype 3D</a></div>
+  </div>
+  <script type="module" src="/src/carte.js"></script>
+</body>
+</html>
